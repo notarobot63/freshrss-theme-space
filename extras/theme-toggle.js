@@ -1,10 +1,10 @@
-/* Optional light/dark button for the Saturne theme.
+/* Optional light/dark button for the Space theme.
  * Paste into the "User JS" extension that ships with FreshRSS.
  * The choice is stored in this browser only.
  */
 (function () {
 	"use strict";
-	var KEY = "saturne-theme";
+	var KEY = "space-theme";
 	var root = document.documentElement;
 
 	function set(dark) {

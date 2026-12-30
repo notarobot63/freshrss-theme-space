@@ -1,8 +1,0 @@
-{
-	"name": "Saturne",
-	"author": "notarobot63",
-	"description": "Articles grouped by day, with Saturn in the sidebar and Voyager in the margin. Light and dark.",
-	"version": "1.0",
-	"files": ["_frss.css", "saturne.css"],
-	"theme-color": { "light": "#c3dade", "dark": "#113048" }
-}

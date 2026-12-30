@@ -1,7 +1,7 @@
 Nunito.woff2
 Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
 
-SaturneTitles.woff2
+SpaceTitles.woff2
 Subset of Righteous, renamed as the license requires.
 Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name "Righteous"
 
