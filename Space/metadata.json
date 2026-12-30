@@ -2,7 +2,7 @@
 	"name": "Space",
 	"author": "notarobot63",
 	"description": "Articles grouped by day, with Saturn, a rocket and a moon in the sidebar and Voyager in the margin. Light and dark.",
-	"version": "1.0",
+	"version": "1.1",
 	"files": [
 		"_frss.css",
 		"space.css"

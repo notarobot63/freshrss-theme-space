@@ -63,7 +63,7 @@ Enable the **User CSS** extension, which also ships with FreshRSS, and paste wha
 Hide Saturn, the rocket and the moon:
 
 ```css
-:root { --m-decor: none !important; }
+:root { --space-sidebar-art: none !important; }
 ```
 
 Hide Voyager:
@@ -76,8 +76,8 @@ Change the accent colours (sidebar highlight, then titles and links):
 
 ```css
 :root {
-	--m-acc: #9fd8c4 !important;
-	--m-tit: #9fd8c4 !important;
+	--space-highlight: #9fd8c4 !important;
+	--space-accent: #9fd8c4 !important;
 }
 ```
 
@@ -101,7 +101,7 @@ Good to know:
 
 ## Update
 
-Replace the `Space` folder with the new one, then reload the page. FreshRSS does not officially support third-party themes, and [its documentation](https://freshrss.github.io/FreshRSS/en/admins/11_Themes.html) warns that updates may overwrite them: keep a copy.
+Replace the `Space` folder with the new one, then reload the page. If you changed colours with User CSS in version 1.0, see the [changelog](CHANGELOG.md) for the new variable names. FreshRSS does not officially support third-party themes, and [its documentation](https://freshrss.github.io/FreshRSS/en/admins/11_Themes.html) warns that updates may overwrite them: keep a copy.
 
 ## Remove
 
